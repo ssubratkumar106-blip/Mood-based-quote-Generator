@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood-Based Quote Generator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌈 Mood Quote Generator</h1>
+    <select id="moodInput">
+  <option value="">-- Select Mood --</option>
+  <option value="happy">😊 Happy</option>
+  <option value="sad">😢 Sad</option>
+  <option value="stressed">😰 Stressed</option>
+  <option value="angry">😡 Angry</option>
+  <option value="motivated">💪 Motivated</option>
+</select>
+
+    <button onclick="getQuote()">Get Quote</button>
+    <div class="quote-box" id="quoteBox"></div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
